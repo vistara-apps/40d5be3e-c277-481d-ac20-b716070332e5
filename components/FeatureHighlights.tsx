@@ -6,11 +6,11 @@ import { cn } from '@/lib/utils';
 export function FeatureHighlights() {
   return (
     <div className="space-y-4">
-      <h2 className="text-xl font-semibold text-foreground mb-4">
+      <h2 className="text-xl font-semibold text-white mb-4">
         New Dashboard GHO Spend/Rewards App
       </h2>
-      <p className="text-sm text-muted-foreground mb-6">
-        Spend Across doing gho points is shared people by tohave application to to meet to and change our thous at user Program, 
+      <p className="text-sm text-gray-400 mb-6">
+        Spend Across doing gho points is shared people by tohave application to to meet to and change our thous at user Program,
         yur or institutions.
       </p>
       
@@ -24,18 +24,18 @@ export function FeatureHighlights() {
               <div className={cn('w-4 h-4 rounded', feature.color.replace('text-', 'bg-'))}></div>
             </div>
             <div className="flex-1">
-              <h3 className="font-medium text-foreground mb-1">{feature.title}</h3>
-              <p className="text-sm text-muted-foreground">{feature.description}</p>
+              <h3 className="font-medium text-white mb-1">{feature.title}</h3>
+              <p className="text-sm text-gray-400">{feature.description}</p>
             </div>
           </div>
         ))}
       </div>
 
       <div className="mt-8">
-        <button className="w-full bg-primary text-primary-foreground py-3 px-6 rounded-xl font-medium hover:bg-primary/90 transition-colors duration-200">
+        <button className="w-full bg-blue-600 text-white py-3 px-6 rounded-xl font-medium hover:bg-blue-700 transition-colors duration-200">
           ALL AND SPEND ↓ FORRACTION
         </button>
-        <p className="text-xs text-muted-foreground mt-3 text-center">
+        <p className="text-xs text-gray-400 mt-3 text-center">
           Edu ora cooler Gas, Optimization now LF Darul 5 scoring.
         </p>
       </div>

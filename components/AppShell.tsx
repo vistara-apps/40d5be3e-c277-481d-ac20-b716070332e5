@@ -21,7 +21,7 @@ export function AppShell({
       <div className="max-w-sm mx-auto px-4 py-6">
         <div className={cn(
           'space-y-6',
-          variant === 'drawer' && 'bg-card rounded-t-3xl p-6 mt-20'
+          variant === 'drawer' && 'bg-gray-800 rounded-t-3xl p-6 mt-20'
         )}>
           {children}
         </div>

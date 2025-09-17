@@ -18,18 +18,18 @@ export function RewardCard({
 }: RewardCardProps) {
   return (
     <div className={cn(
-      'bg-card rounded-xl p-4 card-shadow relative overflow-hidden',
+      'bg-gray-800 rounded-xl p-4 card-shadow relative overflow-hidden',
       isActive && 'bg-gradient-to-br from-yellow-400/10 to-orange-400/10 border border-yellow-400/20',
       className
     )}>
       <div className="space-y-2">
         <div className="flex items-center justify-between">
-          <span className="text-sm text-muted-foreground">{title}</span>
+          <span className="text-sm text-gray-400">{title}</span>
           {isActive && (
             <div className="w-2 h-2 bg-yellow-400 rounded-full animate-pulse"></div>
           )}
         </div>
-        <div className="text-2xl font-bold text-foreground">
+        <div className="text-2xl font-bold text-white">
           {formatCurrency(amount)}
         </div>
       </div>

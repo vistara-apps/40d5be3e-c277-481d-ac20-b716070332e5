@@ -22,11 +22,11 @@ export function TransactionButton({
       case 'primary':
         return 'bg-yellow-400 text-black hover:bg-yellow-500 font-semibold';
       case 'secondary':
-        return 'bg-secondary text-secondary-foreground hover:bg-secondary/80';
+        return 'bg-gray-700 text-white hover:bg-gray-600';
       case 'gasless':
         return 'bg-green-400 text-black hover:bg-green-500 font-semibold';
       default:
-        return 'bg-primary text-primary-foreground hover:bg-primary/90';
+        return 'bg-blue-600 text-white hover:bg-blue-700';
     }
   };
 

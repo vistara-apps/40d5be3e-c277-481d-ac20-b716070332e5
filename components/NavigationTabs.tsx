@@ -16,7 +16,7 @@ export function NavigationTabs({
 }: NavigationTabsProps) {
   return (
     <div className={cn(
-      'flex items-center justify-between bg-card rounded-xl p-1 card-shadow',
+      'flex items-center justify-between bg-gray-800 rounded-xl p-1 card-shadow',
       className
     )}>
       {NAVIGATION_ITEMS.map((item) => (
@@ -26,8 +26,8 @@ export function NavigationTabs({
           className={cn(
             'flex-1 py-2 px-3 rounded-lg text-xs font-medium transition-colors duration-200',
             activeTab === item.id
-              ? 'bg-primary text-primary-foreground'
-              : 'text-muted-foreground hover:text-foreground'
+              ? 'bg-blue-600 text-white'
+              : 'text-gray-400 hover:text-white'
           )}
         >
           {item.label}

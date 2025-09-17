@@ -18,16 +18,16 @@ export function BalanceCard({
 }: BalanceCardProps) {
   return (
     <div className={cn(
-      'bg-card rounded-xl p-4 card-shadow',
+      'bg-gray-800 rounded-xl p-4 card-shadow',
       className
     )}>
       <div className="space-y-2">
-        <span className="text-sm text-muted-foreground">{title}</span>
-        <div className="text-2xl font-bold text-foreground">
+        <span className="text-sm text-gray-400">{title}</span>
+        <div className="text-2xl font-bold text-white">
           {formatCurrency(amount)}
         </div>
         {subtitle && (
-          <span className="text-xs text-muted-foreground">{subtitle}</span>
+          <span className="text-xs text-gray-400">{subtitle}</span>
         )}
       </div>
     </div>
