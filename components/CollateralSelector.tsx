@@ -36,22 +36,22 @@ export function CollateralSelector({
             className={cn(
               'w-full flex items-center justify-between p-3 rounded-lg border transition-colors duration-200',
               selected?.symbol === option.symbol
-                ? 'border-primary bg-primary/10'
-                : 'border-border hover:border-primary/50'
+                ? 'border-blue-600 bg-blue-600/10'
+                : 'border-gray-600 hover:border-blue-600/50'
             )}
           >
             <div className="flex items-center gap-3">
-              <div className="w-8 h-8 bg-muted rounded-full flex items-center justify-center">
+              <div className="w-8 h-8 bg-gray-700 rounded-full flex items-center justify-center">
                 <span className="text-xs font-bold">{option.symbol.slice(0, 2)}</span>
               </div>
               <div className="text-left">
                 <div className="font-medium">{option.symbol}</div>
-                <div className="text-xs text-muted-foreground">{option.name}</div>
+                <div className="text-xs text-gray-400">{option.name}</div>
               </div>
             </div>
             <div className="text-right">
               <div className="font-medium">{formatNumber(option.balance, 4)}</div>
-              <div className="text-xs text-muted-foreground">
+              <div className="text-xs text-gray-400">
                 ${formatNumber(option.balance * option.price)}
               </div>
             </div>
@@ -68,25 +68,25 @@ export function CollateralSelector({
           key={option.symbol}
           onClick={() => handleSelect(option)}
           className={cn(
-            'bg-card rounded-xl p-4 card-shadow border transition-colors duration-200',
+            'bg-gray-800 rounded-xl p-4 card-shadow border transition-colors duration-200',
             selected?.symbol === option.symbol
-              ? 'border-primary bg-primary/5'
-              : 'border-transparent hover:border-primary/30'
+              ? 'border-blue-600 bg-blue-600/5'
+              : 'border-transparent hover:border-blue-600/30'
           )}
         >
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 bg-muted rounded-full flex items-center justify-center">
+              <div className="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center">
                 <span className="font-bold">{option.symbol.slice(0, 2)}</span>
               </div>
               <div className="text-left">
                 <div className="font-semibold">{option.symbol}</div>
-                <div className="text-sm text-muted-foreground">{option.name}</div>
+                <div className="text-sm text-gray-400">{option.name}</div>
               </div>
             </div>
             <div className="text-right">
               <div className="font-semibold">{formatNumber(option.balance, 4)}</div>
-              <div className="text-sm text-muted-foreground">
+              <div className="text-sm text-gray-400">
                 LTV: {(option.ltv * 100).toFixed(0)}%
               </div>
             </div>

@@ -39,7 +39,7 @@ export function WalletConnectButton({
     if (isConnected) {
       return 'w-8 h-8 bg-green-400 text-black rounded-full flex items-center justify-center';
     }
-    return 'bg-primary text-primary-foreground px-4 py-2 rounded-lg hover:bg-primary/90 transition-colors duration-200';
+    return 'bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors duration-200';
   };
 
   return (

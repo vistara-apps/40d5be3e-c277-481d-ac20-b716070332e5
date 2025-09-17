@@ -20,10 +20,10 @@ export function Dashboard() {
         {/* Header */}
         <div className="flex items-center justify-between">
           <div>
-            <h1 className="text-2xl font-bold text-foreground">GHO tokens</h1>
+            <h1 className="text-2xl font-bold text-white">GHO tokens</h1>
             <div className="flex items-center gap-2 mt-1">
               <div className="w-2 h-2 bg-green-400 rounded-full"></div>
-              <span className="text-sm text-muted-foreground">Connected</span>
+              <span className="text-sm text-gray-400">Connected</span>
             </div>
           </div>
           <WalletConnectButton 
@@ -53,10 +53,10 @@ export function Dashboard() {
             </div>
 
             {/* Earned Rewards */}
-            <div className="bg-card rounded-xl p-4 card-shadow">
+            <div className="bg-gray-800 rounded-xl p-4 card-shadow">
               <div className="flex items-center justify-between mb-2">
-                <span className="text-sm text-muted-foreground">Earned from Games</span>
-                <span className="text-sm text-muted-foreground">Spend</span>
+                <span className="text-sm text-gray-400">Earned from Games</span>
+                <span className="text-sm text-gray-400">Spend</span>
               </div>
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-2">
@@ -65,18 +65,18 @@ export function Dashboard() {
                   </div>
                   <span className="text-xl font-bold">${MOCK_USER_DATA.totalEarned}</span>
                 </div>
-                <span className="text-sm text-muted-foreground">Spend</span>
+                <span className="text-sm text-gray-400">Spend</span>
               </div>
-              <div className="w-full bg-muted rounded-full h-2 mt-3">
+              <div className="w-full bg-gray-700 rounded-full h-2 mt-3">
                 <div className="bg-yellow-400 h-2 rounded-full w-3/4"></div>
               </div>
             </div>
 
             {/* Referrals */}
-            <div className="bg-card rounded-xl p-4 card-shadow">
+            <div className="bg-gray-800 rounded-xl p-4 card-shadow">
               <div className="flex items-center justify-between">
                 <div>
-                  <span className="text-sm text-muted-foreground">Referrals</span>
+                  <span className="text-sm text-gray-400">Referrals</span>
                   <div className="flex items-center gap-2 mt-1">
                     <div className="w-6 h-6 bg-green-400 rounded-full flex items-center justify-center">
                       <span className="text-xs font-bold text-black">R</span>
@@ -85,7 +85,7 @@ export function Dashboard() {
                   </div>
                 </div>
                 <div className="text-right">
-                  <span className="text-sm text-muted-foreground">Risk Profile</span>
+                  <span className="text-sm text-gray-400">Risk Profile</span>
                   <div className="flex items-center gap-2 mt-1">
                     <div className="w-6 h-6 bg-purple-400 rounded-full flex items-center justify-center">
                       <span className="text-xs font-bold text-white">P</span>
