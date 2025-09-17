@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "GHO Navigator",
+    "subtitle": "Built with Zara",
+    "description": "GHO Navigator is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://40d5be3ec277481dac20b716070332e5-p4zh.vercel.app",
+    "splashImageUrl": "https://40d5be3ec277481dac20b716070332e5-p4zh.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://40d5be3ec277481dac20b716070332e5-p4zh.vercel.app/image.png",
+    "tagline": "GHO Navigator",
+    "screenshotUrls": [
+      "https://40d5be3ec277481dac20b716070332e5-p4zh.vercel.app/screenshot.png",
+      "https://40d5be3ec277481dac20b716070332e5-p4zh.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://40d5be3ec277481dac20b716070332e5-p4zh.vercel.app/api/webhook"
+  }
+}
